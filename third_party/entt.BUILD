@@ -6,6 +6,6 @@ cc_library(
         "**/*.hpp",
         "**/*.h",
     ]),
-    includes = ["src", "include", "."], 
+    includes = ["single_include", "src", "include", "."],
     visibility = ["//visibility:public"],
 )

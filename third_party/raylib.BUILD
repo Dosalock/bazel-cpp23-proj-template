@@ -14,10 +14,11 @@ cc_library(
     ],
     hdrs = glob([
         "src/**/*.h",
+        "src/platforms/*.c",
         "src/external/*.c",
         "src/external/glfw/**/*.c",
     ]),
-    includes = ["src"],
+    includes = ["src", "src/external/glfw/include", "src/external/glfw/src"],
     defines = ["PLATFORM_DESKTOP", "_GNU_SOURCE"],
     linkopts = select({
         "@platforms//os:linux": ["-lGL", "-lm", "-lpthread", "-ldl", "-lrt", "-lX11", "-lXrandr", "-lXinerama", "-lXi", "-lXcursor"],

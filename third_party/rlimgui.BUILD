@@ -8,6 +8,7 @@ cc_library(
         "extras/**/*.h", # This picks up IconsFontAwesome6.h
     ]),
     includes = ["."],
+    defines = ["IsTextureValid=IsTextureReady"],
     deps = [
         "@imgui//:imgui",
         "@raylib//:raylib",
