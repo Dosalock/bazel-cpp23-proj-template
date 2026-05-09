@@ -1,0 +1,12 @@
+module(
+    name = "my_game",
+    version = "1.0.0",
+)
+
+# Update to the versions Bazel said it resolved to
+bazel_dep(name = "platforms", version = "1.0.0")
+bazel_dep(name = "rules_cc", version = "0.2.17")
+bazel_dep(name = "imgui", version = "1.92.6-docking.bcr.1")
+
+non_bcr_deps = use_extension("//third_party:extensions.bzl", "non_bcr_deps")
+use_repo(non_bcr_deps, "raylib", "rlimgui", "entt")

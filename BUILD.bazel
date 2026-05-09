@@ -1,0 +1,12 @@
+load("@rules_cc//cc:defs.bzl", "cc_binary")
+
+cc_binary(
+    name = "my_game",
+    srcs = ["src/main.cpp", "src/main.h"],
+    deps = [
+        "@entt//:entt",    
+        "@imgui//:imgui",
+        "@raylib//:raylib",
+        "@rlimgui//:rlimgui",
+    ],
+)
